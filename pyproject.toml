@@ -1,0 +1,21 @@
+[project]
+name = "data-eng-s2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sammbaye29-ship-it", email = "sammbaye29@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "load-dotenv>=0.1.0",
+    "pandas>=3.0.5",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+data-eng-s2 = "data_eng_s2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
